@@ -52,8 +52,14 @@ if (menuButton && navigation) {
 
 }
 
+// ============================================
+// 3. CONTACT FORM
+// ============================================
+// Netlify handles contact form submissions.
+// No JavaScript submit handler is required.
+// ============================================
 
-
+/*
 // 3. CONTACT FORM SUBMISSION
 // ============================================
 
@@ -95,7 +101,7 @@ if (contactForm) {
 
         // Check business email configuration
 
-        if (BUSINESS_EMAIL === "your-business-email@example.com") {
+        if (BUSINESS_EMAIL === "arsoftwaresolutions@yahoo.com") {
 
             alert("Contact form is not configured yet. Please update the business email in script.js.");
 
@@ -142,3 +148,4 @@ if (contactForm) {
     });
 
 }
+*/

@@ -101,12 +101,20 @@
       <div class="contact-panel">
         <div class="contact-copy"><p class="eyebrow"><span></span> 04 — LET'S CONNECT</p><h2>Have an idea?<br><em>Let's build it.</em></h2><p>Tell us what you're working on. We'll be happy to discuss how technology can help.</p><div class="contact-decoration">AR<span>✦</span></div></div>
         <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <!-- Netlify form identification -->
+          <input type="hidden" name="form-name" value="contact">
+          <!-- Spam protection -->
+          <div hidden>
+              <label>
+                  Don't fill this out:
+                  <input name="bot-field">
+              </label>
+          </div>
           <label>Your name<input type="text" name="name" placeholder="Enter your name" required></label>
           <label>Email address<input type="email" name="email" placeholder="you@gmail.com" required></label>
           <label>What can we help with?<select name="service"><option>Software Development</option><option>Web Development</option><option>Cloud & DevOps</option><option>IT Infrastructure</option><option>Other enquiry</option></select></label>
           <label>Tell us a little about your project<textarea name="message" rows="3" placeholder="Share a few details..." required></textarea></label>
           <button class="button button-gold" type="submit">Prepare enquiry <span>↗</span></button>
-          <p class="form-note">This form opens your email application to send the enquiry. Add your business email in script.js before publishing.</p>
         </form>
       </div>
     </section>
