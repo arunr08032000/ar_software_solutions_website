@@ -20,7 +20,7 @@ Then visit http://localhost:8000
 - `index.html`: page structure, SEO tags, content, Netlify enquiry form
 - `styles.css`: responsive styling
 - `script.js`: navigation and footer year
-- `assets/logo.svg`, `assets/favicon.svg`: vector brand marks
+- `logo.svg`: vector brand marks
 
 ## Customization
 - Replace `contact@artechops.in` with the actual email address you use.
