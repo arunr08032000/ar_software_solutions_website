@@ -420,3 +420,45 @@ a {
     .section{padding-top:75px;padding-bottom:75px}
     .contact{padding-top:0}
 }
+
+/* ==========================================
+   ABOUT PAGE CUSTOMIZATION
+========================================== */
+
+.about-hero {
+    min-height: 720px;
+}
+
+/* Active navigation */
+
+.navigation a.active {
+    color: var(--gold, #c9a45c);
+}
+
+/* About page paragraph spacing */
+
+.intro-text p {
+    margin-bottom: 18px;
+}
+
+/* Vision and mission cards */
+
+.service-card {
+    min-height: 280px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        min-height: auto;
+    }
+
+    .values-strip {
+        gap: 25px;
+        flex-wrap: wrap;
+    }
+
+}
+
